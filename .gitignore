@@ -1,0 +1,4 @@
+backend-project/node_modules/
+frontend-project/node_modules/
+frontend-project/build/
+backend-project/.env
